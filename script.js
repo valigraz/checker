@@ -31,9 +31,9 @@ const SEARCH_INPUTS = {
         TARGET_RESULT_TEXT: 'Viešoji įstaiga Naujosios Vilnios poliklinika',
         // earliest date inputs
         EARLIEST_DATE: true,
-        DAYS_AHEAD: 7,
+        DAYS_AHEAD: 200,
         EXCLUDE_ORGANIZATIONS: [],
-        INCLUDE_ORGANIZATIONS: []
+        INCLUDE_ORGANIZATIONS: ['Viešoji įstaiga Naujosios Vilnios poliklinika /']
     },
     // search_1: {
     //     MUNI_TEXT: 'Vilniaus m. sav.',
