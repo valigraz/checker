@@ -31,7 +31,7 @@ const SEARCH_INPUTS = {
         TARGET_RESULT_TEXT: 'Viešoji įstaiga Naujosios Vilnios poliklinika',
         // earliest date inputs
         EARLIEST_DATE: true,
-        DAYS_AHEAD: 200,
+        DAYS_AHEAD: 7,
         EXCLUDE_ORGANIZATIONS: [],
         INCLUDE_ORGANIZATIONS: ['Viešoji įstaiga Naujosios Vilnios poliklinika /']
     },
