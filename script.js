@@ -32,7 +32,8 @@ const SEARCH_INPUTS = {
         // earliest date inputs
         EARLIEST_DATE: false,
         DAYS_AHEAD: 200,
-        // EXCLUDE_ORGANIZATIONS: ['Šeškinės poliklinika, VšĮ', 'Euromed klinika, Sanum medicale, UAB', 'Viešoji įstaiga Vilniaus rajono poliklinika']
+        EXCLUDE_ORGANIZATIONS: [],
+        INCLUDE_ORGANIZATIONS: []
     // },
     // search_1: {
     //     MUNI_TEXT: 'Vilniaus m. sav.',
