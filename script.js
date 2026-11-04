@@ -7,32 +7,32 @@ const HEARTBEAT_HOURS = [4, 20]; // UTC hours. Vilnius time +2 hours
 const NOT_FOUND_NOTIFY_HOURS = [11, 13]; // UTC hours. Vilnius time +2 hours
 
 const SEARCH_INPUTS = {
-    search_1: {
-        MUNI_TEXT: 'Vilniaus m. sav.',
-        MUNI_SEARCH: 'Vilniaus',
-        PRACT_TEXT: '',
-        PRACT_SEARCH: '',
-        SERVICE_TEXT: 'Fizinės medicinos ir reabilitacijos gydytojo konsultacija (Suaugusiems) II lygis',
-        SERVICE_SEARCH: 'Fizinės medicinos',
-        TARGET_RESULT_TEXT: 'Šeškinės poliklinika',
-        // earliest date inputs
-        EARLIEST_DATE: true,
-        DAYS_AHEAD: 14,
-        EXCLUDE_ORGANIZATIONS: [],
-        INCLUDE_ORGANIZATIONS: ['Šeškinės poliklinika, VšĮ /']
-    },
     // search_1: {
     //     MUNI_TEXT: 'Vilniaus m. sav.',
     //     MUNI_SEARCH: 'Vilniaus',
     //     PRACT_TEXT: '',
     //     PRACT_SEARCH: '',
-    //     SERVICE_TEXT: 'Fizinės medicinos ir reabilitacijos gydytojo konsultacija (Vaikams) II lygis',
+    //     SERVICE_TEXT: 'Fizinės medicinos ir reabilitacijos gydytojo konsultacija (Suaugusiems) II lygis',
     //     SERVICE_SEARCH: 'Fizinės medicinos',
-    //     TARGET_RESULT_TEXT: 'Antakalnio poliklinika',
+    //     TARGET_RESULT_TEXT: 'Šeškinės poliklinika',
     //     // earliest date inputs
-    //     EARLIEST_DATE: false,
-    //     DAYS_AHEAD: 2,
-    //     EXCLUDE_ORGANIZATIONS: ['Šeškinės poliklinika, VšĮ', 'Euromed klinika, Sanum medicale, UAB', 'Viešoji įstaiga Vilniaus rajono poliklinika']
+    //     EARLIEST_DATE: true,
+    //     DAYS_AHEAD: 14,
+    //     EXCLUDE_ORGANIZATIONS: [],
+    //     INCLUDE_ORGANIZATIONS: ['Šeškinės poliklinika, VšĮ /']
+    // },
+    search_1: {
+        MUNI_TEXT: 'Vilniaus m. sav.',
+        MUNI_SEARCH: 'Vilniaus',
+        PRACT_TEXT: '',
+        PRACT_SEARCH: '',
+        SERVICE_TEXT: 'Fizinės medicinos ir reabilitacijos gydytojo konsultacija (Vaikams) II lygis',
+        SERVICE_SEARCH: 'Fizinės medicinos',
+        TARGET_RESULT_TEXT: 'Viešoji įstaiga Naujosios Vilnios poliklinika',
+        // earliest date inputs
+        EARLIEST_DATE: false,
+        DAYS_AHEAD: 200,
+        // EXCLUDE_ORGANIZATIONS: ['Šeškinės poliklinika, VšĮ', 'Euromed klinika, Sanum medicale, UAB', 'Viešoji įstaiga Vilniaus rajono poliklinika']
     // },
     // search_1: {
     //     MUNI_TEXT: 'Vilniaus m. sav.',
