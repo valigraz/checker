@@ -30,7 +30,7 @@ const SEARCH_INPUTS = {
         SERVICE_SEARCH: 'Fizinės medicinos',
         TARGET_RESULT_TEXT: 'Viešoji įstaiga Naujosios Vilnios poliklinika',
         // earliest date inputs
-        EARLIEST_DATE: false,
+        EARLIEST_DATE: true,
         DAYS_AHEAD: 200,
         EXCLUDE_ORGANIZATIONS: [],
         INCLUDE_ORGANIZATIONS: []
