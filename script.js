@@ -21,19 +21,47 @@ const SEARCH_INPUTS = {
     //     EXCLUDE_ORGANIZATIONS: [],
     //     INCLUDE_ORGANIZATIONS: ['Šeškinės poliklinika, VšĮ /']
     // },
+    // search_1: {
+    //     MUNI_TEXT: 'Vilniaus m. sav.',
+    //     MUNI_SEARCH: 'Vilniaus',
+    //     PRACT_TEXT: '',
+    //     PRACT_SEARCH: '',
+    //     SERVICE_TEXT: 'Fizinės medicinos ir reabilitacijos gydytojo konsultacija (Vaikams) II lygis',
+    //     SERVICE_SEARCH: 'Fizinės medicinos',
+    //     TARGET_RESULT_TEXT: 'Viešoji įstaiga Naujosios Vilnios poliklinika',
+    //     // earliest date inputs
+    //     EARLIEST_DATE: true,
+    //     DAYS_AHEAD: 7,
+    //     EXCLUDE_ORGANIZATIONS: [],
+    //     INCLUDE_ORGANIZATIONS: ['Viešoji įstaiga Naujosios Vilnios poliklinika /']
+    // },
     search_1: {
         MUNI_TEXT: 'Vilniaus m. sav.',
         MUNI_SEARCH: 'Vilniaus',
         PRACT_TEXT: '',
         PRACT_SEARCH: '',
-        SERVICE_TEXT: 'Fizinės medicinos ir reabilitacijos gydytojo konsultacija (Vaikams) II lygis',
-        SERVICE_SEARCH: 'Fizinės medicinos',
-        TARGET_RESULT_TEXT: 'Viešoji įstaiga Naujosios Vilnios poliklinika',
+        SERVICE_TEXT: 'Dermatovenerologija (Suaugusiems) II lygis',
+        SERVICE_SEARCH: 'Dermatovenerologija (Suaugusiems) II lygis',
+        TARGET_RESULT_TEXT: 'Dermatovenerologija (Suaugusiems) II lygis',
         // earliest date inputs
         EARLIEST_DATE: true,
         DAYS_AHEAD: 7,
         EXCLUDE_ORGANIZATIONS: [],
-        INCLUDE_ORGANIZATIONS: ['Viešoji įstaiga Naujosios Vilnios poliklinika /']
+        INCLUDE_ORGANIZATIONS: []
+    },
+    search_2: {
+        MUNI_TEXT: 'Vilniaus m. sav.',
+        MUNI_SEARCH: 'Vilniaus',
+        PRACT_TEXT: '',
+        PRACT_SEARCH: '',
+        SERVICE_TEXT: 'Dermatovenerologija (Suaugusiems)',
+        SERVICE_SEARCH: 'Dermatovenerologija (Suaugusiems)',
+        TARGET_RESULT_TEXT: 'Dermatovenerologija (Suaugusiems)',
+        // earliest date inputs
+        EARLIEST_DATE: true,
+        DAYS_AHEAD: 7,
+        EXCLUDE_ORGANIZATIONS: [],
+        INCLUDE_ORGANIZATIONS: []
     },
     // search_1: {
     //     MUNI_TEXT: 'Vilniaus m. sav.',
@@ -373,7 +401,7 @@ function sendHeartbeat(heartBeatHours) {
 
         await Promise.all([
             runSearchAndCheck(page1, SEARCH_INPUTS.search_1),
-            // runSearchAndCheck(page2, SEARCH_INPUTS.search_2),
+            runSearchAndCheck(page2, SEARCH_INPUTS.search_2),
             // runSearchAndCheck(page3, SEARCH_INPUTS.search_3),
         ]);
 
