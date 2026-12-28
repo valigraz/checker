@@ -44,7 +44,7 @@ const SEARCH_INPUTS = {
         SERVICE_SEARCH: 'Dermatovenerologija (Suaugusiems) II lygis',
         TARGET_RESULT_TEXT: 'Dermatovenerologija (Suaugusiems) II lygis',
         // earliest date inputs
-        EARLIEST_DATE: true,
+        EARLIEST_DATE: false,
         DAYS_AHEAD: 7,
         EXCLUDE_ORGANIZATIONS: [],
         INCLUDE_ORGANIZATIONS: []
