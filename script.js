@@ -327,12 +327,12 @@ function sendHeartbeat(heartBeatHours) {
 
     try {
         const page1 = await browser.createBrowserContext().then(c => c.newPage());
-        // const page2 = await browser.createBrowserContext().then(c => c.newPage());
+        const page2 = await browser.createBrowserContext().then(c => c.newPage());
         // const page3 = await browser.createBrowserContext().then(c => c.newPage());
 
         await Promise.all([
             page1.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 }),
-            // page2.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 }),
+            page2.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 }),
             // page3.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 }),
         ]);
 
